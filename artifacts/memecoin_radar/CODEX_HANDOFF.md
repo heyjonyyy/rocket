@@ -2,8 +2,8 @@
 
 As of 2026-09-23T15:10Z. Research infrastructure, not a strategy. Continue on the existing branch. Do not open a second pull request.
 
-- Repo: https://github.com/jhonnyisaacc/rocket
-- Pull request: https://github.com/jhonnyisaacc/rocket/pull/30
+- Repo: https://github.com/heyjonyyy/rocket
+- Pull request: https://github.com/heyjonyyy/rocket/pull/30
 - Branch: `cursor/memecoin-radar-intake-f1ca`
 - Operator: Jhonny Vergara
 - Model for new work: Grok 4.7 high fast (`grok-4.7-high-fast`). Do not use Opus 5.5.
@@ -16,7 +16,7 @@ The current liquidity floor, age window, WATCH gates, ranking, and feature set a
 
 Every JSON result keeps `edge=NO_EDGE_VALIDATED` and `execution_enabled=false`. A `WATCH_ENTER` row is not a buy. `NO_EDGE_VALIDATED` is an allowed conclusion. Human-gated. Read-only. Identification is not an entry. Browser and X are evidence sources, not execution.
 
-Ignore futures, Hyperliquid, and `rocket/workflows/crypto.py`. PR https://github.com/jhonnyisaacc/rocket/pull/27 is research history. Do not merge it and do not commit its dump.
+Ignore futures, Hyperliquid, and `rocket/workflows/crypto.py`. PR https://github.com/heyjonyyy/rocket/pull/27 is research history. Do not merge it and do not commit its dump.
 
 `HELIUS_API_KEY` is the only Helius env name. It is a Cloud Agent runtime secret and is also set on the operator's computer. Never print it. Never write it into files, JSON, commits, logs, or chat. Strip any URL that contains `api-key=`.
 

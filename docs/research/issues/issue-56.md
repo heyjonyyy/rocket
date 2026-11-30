@@ -12,7 +12,7 @@ Required now: (1) independent scientific reviewer identity/process; (2) whether 
 
 ## Inherited evidence
 
-https://github.com/jhonnyisaacc/rocket/pull/49; repository governance charter/roles supplied by governance PR.
+https://github.com/heyjonyyy/rocket/pull/49; repository governance charter/roles supplied by governance PR.
 
 ## Unlock condition
 
@@ -32,7 +32,7 @@ Missing near-term values/process blocks #53 admission/freeze. MOM-002 FAIL still
 
 ## Dependencies
 
-#57 governance; #58 power audit informs terminal/descriptive economic decision; #60 mandatory account rollout is retired; scientific process records model/family, role, isolated context and contribution history, even when @jhonnyisaacc publishes it. This item does not require downstream risk/capital charter #59.
+#57 governance; #58 power audit informs terminal/descriptive economic decision; #60 mandatory account rollout is retired; scientific process records model/family, role, isolated context and contribution history, even when @heyjonyyy publishes it. This item does not require downstream risk/capital charter #59.
 
 ## Trial impact
 
@@ -48,11 +48,11 @@ Codex or equivalent; implementation already present in #49 where specified.
 
 ## Reviewer
 
-Human jhonnyisaacc for charter/identity decision; scientific reviewer remains UNRESOLVED.
+Human heyjonyyy for charter/identity decision; scientific reviewer remains UNRESOLVED.
 
 ## Evidence links
 
-https://github.com/jhonnyisaacc/rocket/pull/49; repository governance charter/roles supplied by governance PR.
+https://github.com/heyjonyyy/rocket/pull/49; repository governance charter/roles supplied by governance PR.
 
 Safety: `READ_ONLY_RESEARCH_ONLY_HUMAN_GATED`. No scoring, trading or live execution is authorized by this issue. WIP limit: 3.
 

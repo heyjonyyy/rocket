@@ -1,6 +1,6 @@
 {
   "project_id": "PVT_kwHOA5rv284Blgkv",
-  "project_url": "https://github.com/users/jhonnyisaacc/projects/4",
+  "project_url": "https://github.com/users/heyjonyyy/projects/4",
   "audited_at": "2026-10-05T20:49:55.663805+00:00",
   "audit_scope": "Operational metadata agrees with complete live inventory; canonical #57/#65 merges verified; no scientific acceptance inferred",
   "live_payload_sha256": "2a26640b74f8923b2b2febaf336f9d24909e88c3da39129704a7b74689b98c03",
@@ -9,7 +9,7 @@
     {
       "id": "PVTI_lAHOA5rv284Blgkvzg-sTcs",
       "project_id": "PVT_kwHOA5rv284Blgkv",
-      "repository": "jhonnyisaacc/rocket",
+      "repository": "heyjonyyy/rocket",
       "primary_work_item": true,
       "status": "Review / Gate",
       "research_state": "Admitted",
@@ -25,7 +25,7 @@
     {
       "id": "PVTI_lAHOA5rv284Blgkvzg-sTfA",
       "project_id": "PVT_kwHOA5rv284Blgkv",
-      "repository": "jhonnyisaacc/rocket",
+      "repository": "heyjonyyy/rocket",
       "primary_work_item": true,
       "status": "Done",
       "research_state": "Passed",
@@ -41,7 +41,7 @@
     {
       "id": "PVTI_lAHOA5rv284Blgkvzg-sTiU",
       "project_id": "PVT_kwHOA5rv284Blgkv",
-      "repository": "jhonnyisaacc/rocket",
+      "repository": "heyjonyyy/rocket",
       "primary_work_item": true,
       "status": "Backlog",
       "research_state": "Draft",
@@ -57,7 +57,7 @@
     {
       "id": "PVTI_lAHOA5rv284Blgkvzg-sTlU",
       "project_id": "PVT_kwHOA5rv284Blgkv",
-      "repository": "jhonnyisaacc/rocket",
+      "repository": "heyjonyyy/rocket",
       "primary_work_item": true,
       "status": "Parked",
       "research_state": "Draft",
@@ -73,7 +73,7 @@
     {
       "id": "PVTI_lAHOA5rv284Blgkvzg-sToc",
       "project_id": "PVT_kwHOA5rv284Blgkv",
-      "repository": "jhonnyisaacc/rocket",
+      "repository": "heyjonyyy/rocket",
       "primary_work_item": true,
       "status": "Ready",
       "research_state": "Admitted",
@@ -90,7 +90,7 @@
     {
       "id": "PVTI_lAHOA5rv284Blgkvzg-sTr4",
       "project_id": "PVT_kwHOA5rv284Blgkv",
-      "repository": "jhonnyisaacc/rocket",
+      "repository": "heyjonyyy/rocket",
       "primary_work_item": true,
       "status": "Backlog",
       "research_state": "Draft",
@@ -106,7 +106,7 @@
     {
       "id": "PVTI_lAHOA5rv284Blgkvzg-sTvs",
       "project_id": "PVT_kwHOA5rv284Blgkv",
-      "repository": "jhonnyisaacc/rocket",
+      "repository": "heyjonyyy/rocket",
       "primary_work_item": true,
       "status": "Parked",
       "research_state": "Draft",
@@ -122,7 +122,7 @@
     {
       "id": "PVTI_lAHOA5rv284Blgkvzg-sTxk",
       "project_id": "PVT_kwHOA5rv284Blgkv",
-      "repository": "jhonnyisaacc/rocket",
+      "repository": "heyjonyyy/rocket",
       "primary_work_item": false,
       "status": "Done",
       "research_state": "Historical",
@@ -138,7 +138,7 @@
     {
       "id": "PVTI_lAHOA5rv284Blgkvzg-sTzQ",
       "project_id": "PVT_kwHOA5rv284Blgkv",
-      "repository": "jhonnyisaacc/rocket",
+      "repository": "heyjonyyy/rocket",
       "primary_work_item": false,
       "status": "Review / Gate",
       "research_state": "Admission Review",
@@ -154,7 +154,7 @@
     {
       "id": "PVTI_lAHOA5rv284Blgkvzg-sT2A",
       "project_id": "PVT_kwHOA5rv284Blgkv",
-      "repository": "jhonnyisaacc/rocket",
+      "repository": "heyjonyyy/rocket",
       "primary_work_item": false,
       "status": "Parked",
       "research_state": "Historical",
@@ -170,7 +170,7 @@
     {
       "id": "PVTI_lAHOA5rv284Blgkvzg-sT4s",
       "project_id": "PVT_kwHOA5rv284Blgkv",
-      "repository": "jhonnyisaacc/rocket",
+      "repository": "heyjonyyy/rocket",
       "primary_work_item": false,
       "status": "Parked",
       "research_state": "Historical",
@@ -186,7 +186,7 @@
     {
       "id": "PVTI_lAHOA5rv284Blgkvzg-sT8o",
       "project_id": "PVT_kwHOA5rv284Blgkv",
-      "repository": "jhonnyisaacc/rocket",
+      "repository": "heyjonyyy/rocket",
       "primary_work_item": false,
       "status": "Parked",
       "research_state": "Historical",
@@ -202,7 +202,7 @@
     {
       "id": "PVTI_lAHOA5rv284Blgkvzg-sUBQ",
       "project_id": "PVT_kwHOA5rv284Blgkv",
-      "repository": "jhonnyisaacc/rocket",
+      "repository": "heyjonyyy/rocket",
       "primary_work_item": false,
       "status": "Parked",
       "research_state": "Historical",
@@ -218,7 +218,7 @@
     {
       "id": "PVTI_lAHOA5rv284Blgkvzg-sUFI",
       "project_id": "PVT_kwHOA5rv284Blgkv",
-      "repository": "jhonnyisaacc/rocket",
+      "repository": "heyjonyyy/rocket",
       "primary_work_item": false,
       "status": "Parked",
       "research_state": "Historical",
@@ -234,7 +234,7 @@
     {
       "id": "PVTI_lAHOA5rv284Blgkvzg-sbLw",
       "project_id": "PVT_kwHOA5rv284Blgkv",
-      "repository": "jhonnyisaacc/rocket",
+      "repository": "heyjonyyy/rocket",
       "primary_work_item": false,
       "status": "Done",
       "research_state": "Passed",
@@ -250,7 +250,7 @@
     {
       "id": "PVTI_lAHOA5rv284Blgkvzg-tZKg",
       "project_id": "PVT_kwHOA5rv284Blgkv",
-      "repository": "jhonnyisaacc/rocket",
+      "repository": "heyjonyyy/rocket",
       "primary_work_item": true,
       "status": "Review / Gate",
       "research_state": "Admitted",
@@ -266,7 +266,7 @@
     {
       "id": "PVTI_lAHOA5rv284Blgkvzg-tZM4",
       "project_id": "PVT_kwHOA5rv284Blgkv",
-      "repository": "jhonnyisaacc/rocket",
+      "repository": "heyjonyyy/rocket",
       "primary_work_item": true,
       "status": "Parked",
       "research_state": "Draft",
@@ -282,7 +282,7 @@
     {
       "id": "PVTI_lAHOA5rv284Blgkvzg-tZPw",
       "project_id": "PVT_kwHOA5rv284Blgkv",
-      "repository": "jhonnyisaacc/rocket",
+      "repository": "heyjonyyy/rocket",
       "primary_work_item": false,
       "status": "Done",
       "research_state": "Historical",

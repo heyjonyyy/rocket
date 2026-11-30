@@ -12,10 +12,10 @@ The human-value contract is to determine whether a scientifically defensible BTC
 
 ## Decisions reserved to the human
 
-Before MOM-002, [#56](https://github.com/jhonnyisaacc/rocket/issues/56) requires
+Before MOM-002, [#56](https://github.com/heyjonyyy/rocket/issues/56) requires
 only independent scientific reviewer identity/process, appropriateness of
 the proposed 40bp hurdle, minimum effect worth prospective continuation,
-the post-[#58](https://github.com/jhonnyisaacc/rocket/issues/58) choice of
+the post-[#58](https://github.com/heyjonyyy/rocket/issues/58) choice of
 terminal versus descriptive economics, and confirmation of the research-line
 STOP philosophy. The first four remain HUMAN_DECISION_REQUIRED. The 2026-10-05
 human mandate already confirms the STOP/no-MOM-003 philosophy; its attribution
@@ -24,7 +24,7 @@ reviewed-main publication. The power audit does not make these value judgments.
 
 Final leverage, trade risk, exposure, drawdown, pilot capital/loss and
 venue/account/live-capital authorization are deferred to Parked
-[#59](https://github.com/jhonnyisaacc/rocket/issues/59). It unlocks only on an
+[#59](https://github.com/heyjonyyy/rocket/issues/59). It unlocks only on an
 audited MOM-002 historical PASS acknowledged by the human and is automatically
 Rejected on MOM-002 FAIL. These downstream values do not block MOM-002.
 
@@ -55,4 +55,4 @@ Failure is a successful research outcome. A required upstream FAIL kills depende
 
 `RESEARCH_LINE_REJECTED` follows required gate failure when no independently admitted alternative remains. Preserve all negative evidence and stop. Missing evidence is BLOCKED with an explicit kill condition, never a permanent waiting room.
 
-Routine admitted work needs no further prompting. Human intervention is normally limited to this charter, reviewer identity/process, acknowledgment of a future MOM-002 PASS before downstream decomposition, and the capital gate. Current program outcome: Active, with unresolved human decisions. [Decision issue #56](https://github.com/jhonnyisaacc/rocket/issues/56).
+Routine admitted work needs no further prompting. Human intervention is normally limited to this charter, reviewer identity/process, acknowledgment of a future MOM-002 PASS before downstream decomposition, and the capital gate. Current program outcome: Active, with unresolved human decisions. [Decision issue #56](https://github.com/heyjonyyy/rocket/issues/56).

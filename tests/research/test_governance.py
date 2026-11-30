@@ -238,7 +238,7 @@ def test_wip_and_admission_unlock_evidence_before_dispatch():
     item = {"id": config["items"]["power"]["id"], "primary_work_item": True, "status": "Ready", "priority": "P0",
             "admission_verified": True, "dependencies_verified": True,
             "unlock_verified": False, "kill_condition": "FAIL rejects downstream",
-            "project_id": config["project"]["id"], "repository": "jhonnyisaacc/rocket",
+            "project_id": config["project"]["id"], "repository": "heyjonyyy/rocket",
             "review_tier": fields["Review Tier"], "gate_source": fields["Gate Source"],
             "trial_budget": 0, "trials_consumed": 0}
     others = [dict(item, id=config["items"][key]["id"], status="Parked")

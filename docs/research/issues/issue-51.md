@@ -12,7 +12,7 @@ Independently accept/reproduce the already implemented DOWN-barrier correction; 
 
 ## Inherited evidence
 
-https://github.com/jhonnyisaacc/rocket/pull/49; https://github.com/jhonnyisaacc/rocket/pull/50; https://github.com/jhonnyisaacc/rocket/blob/7c42582168e7538cfac00393bc3ffce54beb21b1/docs/research/momentum/REPLICATION_REPORT.md; https://github.com/jhonnyisaacc/rocket/blob/7c42582168e7538cfac00393bc3ffce54beb21b1/docs/research/momentum/TIER_B_SOURCE_AUDIT.md
+https://github.com/heyjonyyy/rocket/pull/49; https://github.com/heyjonyyy/rocket/pull/50; https://github.com/heyjonyyy/rocket/blob/7c42582168e7538cfac00393bc3ffce54beb21b1/docs/research/momentum/REPLICATION_REPORT.md; https://github.com/heyjonyyy/rocket/blob/7c42582168e7538cfac00393bc3ffce54beb21b1/docs/research/momentum/TIER_B_SOURCE_AUDIT.md
 
 ## Unlock condition
 
@@ -52,7 +52,7 @@ UNRESOLVED — independent FOUNDATION methodology reviewer; no second GitHub acc
 
 ## Evidence links
 
-https://github.com/jhonnyisaacc/rocket/pull/49; https://github.com/jhonnyisaacc/rocket/pull/50; https://github.com/jhonnyisaacc/rocket/blob/7c42582168e7538cfac00393bc3ffce54beb21b1/docs/research/momentum/REPLICATION_REPORT.md; https://github.com/jhonnyisaacc/rocket/blob/7c42582168e7538cfac00393bc3ffce54beb21b1/docs/research/momentum/TIER_B_SOURCE_AUDIT.md
+https://github.com/heyjonyyy/rocket/pull/49; https://github.com/heyjonyyy/rocket/pull/50; https://github.com/heyjonyyy/rocket/blob/7c42582168e7538cfac00393bc3ffce54beb21b1/docs/research/momentum/REPLICATION_REPORT.md; https://github.com/heyjonyyy/rocket/blob/7c42582168e7538cfac00393bc3ffce54beb21b1/docs/research/momentum/TIER_B_SOURCE_AUDIT.md
 
 Safety: `READ_ONLY_RESEARCH_ONLY_HUMAN_GATED`. No scoring, trading or live execution is authorized by this issue. WIP limit: 3.
 

@@ -1,6 +1,6 @@
 # Live Project configuration and remaining UI steps
 
-Project: [Rocket — Derivatives Strategy Research](https://github.com/users/jhonnyisaacc/projects/4), user-owned Projects v2 #4, linked to jhonnyisaacc/rocket. The live readback on 2026-10-05 reports **public**; mutations require authenticated Projects write access. All seven Status options and nineteen custom fields exist (32 total including native fields). GitHub rejects the reserved custom name `Reviewer`; the equivalent text field is **Research Reviewer**. Native `Reviewers` is GitHub PR review requests, not the scientific identity field.
+Project: [Rocket — Derivatives Strategy Research](https://github.com/users/heyjonyyy/projects/4), user-owned Projects v2 #4, linked to heyjonyyy/rocket. The live readback on 2026-10-05 reports **public**; mutations require authenticated Projects write access. All seven Status options and nineteen custom fields exist (32 total including native fields). GitHub rejects the reserved custom name `Reviewer`; the equivalent text field is **Research Reviewer**. Native `Reviewers` is GitHub PR review requests, not the scientific identity field.
 
 Status: Backlog, Ready, In Progress, Review / Gate, Done, Rejected, Parked. Program Outcome: Active, Strategy Validated, Research Line Rejected, Ready for Capital Review. Priority/Family/Type/State/Phase options match the request. Trials Consumed is numeric; unknown historical totals stay blank with evidence annotations. Program outcome is synchronized across linked items by audited code-gate disposition; it is not an LLM's subjective decision.
 
@@ -51,12 +51,12 @@ protection. No replacement, bypass exception or unrelated setting was changed.
 Ordinary PRs need no second GitHub account/App, scientific review, admission,
 research WIP slot or mandatory Governance checks. #63/#64 became CLEAN/MERGEABLE
 immediately after removal. Final live verification shows both subsequently merged
-by `jhonnyisaacc` on 2026-10-05; this correction did not perform those merges.
+by `heyjonyyy` on 2026-10-05; this correction did not perform those merges.
 
 Scientific approval records reviewer role/model family, isolated pre-result
 context, contribution history, exact commit/artifact hashes and decision. The
 reviewer must not have designed or implemented the experiment. Evidence can be
-committed/pushed by `jhonnyisaacc`; GitHub username is not proof of scientific
+committed/pushed by `heyjonyyy`; GitHub username is not proof of scientific
 independence. #56 still resolves the scientific reviewer/process and human
 values. #60's mandatory separate-account rollout is retired; technical identity
 separation is optional infrastructure with no admission or repository blocker.

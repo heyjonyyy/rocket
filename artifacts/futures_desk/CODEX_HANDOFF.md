@@ -3,7 +3,7 @@
 Written 2026-09-23 for the next agent (Codex or otherwise). This is the project record. It is not a new strategy and it is not permission to tune a rejected rule.
 
 Operator: Jhonny Vergara.
-Repo: https://github.com/jhonnyisaacc/rocket
+Repo: https://github.com/heyjonyyy/rocket
 Model preference for this project: Grok 4.7 high fast only (`grok-4.7-high-fast`). Do not use Opus 5.5.
 
 ## What Rocket is trying to become
@@ -21,10 +21,10 @@ Production preference, not a research filter: a small number of high-conviction 
 ## Read these first
 
 1. This file.
-2. https://github.com/jhonnyisaacc/rocket/pull/32 — latest research generation. Daily 50-close break. Hypothesis rejected.
-3. https://github.com/jhonnyisaacc/rocket/pull/31 — finished bakeoff. Do not edit its contracts or results to rescue them.
-4. https://github.com/jhonnyisaacc/rocket/pull/29 — staged live scan. Not the strategy. Do not treat it as complete.
-5. https://github.com/jhonnyisaacc/rocket/pull/28 — historical only. Zero primary fills. Do not re-encode it as the live detector and do not relax it because later counts were nonzero.
+2. https://github.com/heyjonyyy/rocket/pull/32 — latest research generation. Daily 50-close break. Hypothesis rejected.
+3. https://github.com/heyjonyyy/rocket/pull/31 — finished bakeoff. Do not edit its contracts or results to rescue them.
+4. https://github.com/heyjonyyy/rocket/pull/29 — staged live scan. Not the strategy. Do not treat it as complete.
+5. https://github.com/heyjonyyy/rocket/pull/28 — historical only. Zero primary fills. Do not re-encode it as the live detector and do not relax it because later counts were nonzero.
 
 ## Current end state
 
@@ -63,7 +63,7 @@ Open doctrine, still unresolved, do not pick after seeing PnL: pullback vs locke
 
 ## PR #29 — staged scan, not an entry engine
 
-https://github.com/jhonnyisaacc/rocket/pull/29
+https://github.com/heyjonyyy/rocket/pull/29
 Branch: `cursor/staged-futures-scan-d9f7`
 Not merged. Not strategy-complete.
 
@@ -95,7 +95,7 @@ Strategy gap, short form: weekly velocity, daily pivots, locked impulse, 75–86
 
 ## PR #31 — finished bakeoff, do not rescue
 
-https://github.com/jhonnyisaacc/rocket/pull/31
+https://github.com/heyjonyyy/rocket/pull/31
 Branch: `cursor/futures-bakeoff-contracts-23d2` (based on the staged-scan branch). Draft. Do not mutate `CONTRACTS.md` or `RESULTS.md` to make a winner.
 
 Five frozen contracts. Clocks that were constraints for that bakeoff: bias may use W/D, setup on 4h, fill at the next 1h open. That clock is why 12 months could not be scored. It is not a law for every future hypothesis.
@@ -124,7 +124,7 @@ Left uncontracted on purpose because they cannot sit on a 4h-setup / 1h-fill clo
 
 ## PR #32 — daily continuation, rejected
 
-https://github.com/jhonnyisaacc/rocket/pull/32
+https://github.com/heyjonyyy/rocket/pull/32
 Branch: `cursor/daily-trb-50d-v1-c2f7` from main. Draft.
 Files:
 
@@ -206,4 +206,4 @@ python3 -m pytest -q -m 'not integration'
 
 ## Keys
 
-No trading key, wallet, or seed. Do not ask for one. Hyperliquid public info and the public CFTC report are enough for research. GitHub access to `jhonnyisaacc/rocket` is what a PR needs.
+No trading key, wallet, or seed. Do not ask for one. Hyperliquid public info and the public CFTC report are enough for research. GitHub access to `heyjonyyy/rocket` is what a PR needs.

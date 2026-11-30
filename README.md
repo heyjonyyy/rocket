@@ -8,7 +8,7 @@ any bot  →  rocket <workflow> --json  →  ResearchResult  →  adapter presen
 
 Safety: `READ_ONLY_RESEARCH_ONLY_HUMAN_GATED`. No orders, no signing, no automatic holdings or watch changes.
 
-Listing match stays in `listings/`. Swaps and bridges live in [Whale](https://github.com/jhonnyisaacc/whale). Rocket does not import either tree, and `listings/` will not send a live order.
+Listing match stays in `listings/`. Swaps and bridges live in [Whale](https://github.com/heyjonyyy/whale). Rocket does not import either tree, and `listings/` will not send a live order.
 
 Design: [docs/ROCKET_PLAN.md](docs/ROCKET_PLAN.md)
 
@@ -31,12 +31,12 @@ Small manifests and code stay in the repo; anything over ~1MB goes to the
 dataset. Fetch what you need, for example:
 
 ```bash
-hf download jhonnyisaacc/rocket --repo-type=dataset \
+hf download heyjonyyy/rocket --repo-type=dataset \
   --include 'docs/research/memecoin/data/*'
 ```
 # Autonomous derivatives research governance
 
-The [Research Project](https://github.com/users/jhonnyisaacc/projects/4) is a gated
+The [Research Project](https://github.com/users/heyjonyyy/projects/4) is a gated
 decision tree with WIP 3. Start with the [charter](docs/research/RESEARCH_CHARTER.md),
 [protocol](docs/research/AUTONOMOUS_RESEARCH_PROTOCOL.md), and
 [trial ledger](docs/research/TRIAL_LEDGER.md). Minimal machine gates and the

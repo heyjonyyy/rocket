@@ -119,7 +119,7 @@ def select_next(root, snapshot, wip_limit=3):
             raise GateError("Duplicate primary WIP item")
         seen.add(item["id"])
         key, contract = contracts[item["id"]]
-        if item.get("project_id") != config["project"]["id"] or item.get("repository") != "jhonnyisaacc/rocket":
+        if item.get("project_id") != config["project"]["id"] or item.get("repository") != "heyjonyyy/rocket":
             raise GateError("Canonical member Project/repository identity mismatch")
         if item.get("research_state") in {"Historical", "Failed"} or item.get("operational_service") is True:
             continue

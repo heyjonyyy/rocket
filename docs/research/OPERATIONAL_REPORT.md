@@ -1,6 +1,6 @@
 # Rocket autonomous research program — operational report
 
-Updated 2026-10-05 for the existing [PR #57](https://github.com/jhonnyisaacc/rocket/pull/57)
+Updated 2026-10-05 for the existing [PR #57](https://github.com/heyjonyyy/rocket/pull/57)
 on `chore/autonomous-research-project`. Safety remains
 **READ_ONLY_RESEARCH_ONLY_HUMAN_GATED**. MOM-002 is Draft /
 **NEEDS_PRE_RESULT_GATE_REVIEW**, unapproved, unadmitted and unscored. Its
@@ -10,7 +10,7 @@ MAE analysis, new alpha trial, market acquisition or execution occurred.
 
 ## Project and persistent authority
 
-[Project #4](https://github.com/users/jhonnyisaacc/projects/4) is preserved,
+[Project #4](https://github.com/users/heyjonyyy/projects/4) is preserved,
 with seven Status values, existing families/types/states/phases and WIP=3.
 There are 18 items and 32 total fields (19 custom). Five added fields:
 Trial Budget (Number), Gate Source, Review Tier, PR Disposition (single
@@ -28,9 +28,9 @@ Project reports public; this task did not change its visibility. See
 [configuration](PROJECT_CONFIGURATION.md) for API limitations.
 
 Issues #51–#56 were refined with specific rationale, dependencies and review
-requirements. Added [#58 synthetic power audit](https://github.com/jhonnyisaacc/rocket/issues/58),
-[#59 deferred risk/capital charter](https://github.com/jhonnyisaacc/rocket/issues/59)
-and [#60 retired mandatory identity rollout](https://github.com/jhonnyisaacc/rocket/issues/60).
+requirements. Added [#58 synthetic power audit](https://github.com/heyjonyyy/rocket/issues/58),
+[#59 deferred risk/capital charter](https://github.com/heyjonyyy/rocket/issues/59)
+and [#60 retired mandatory identity rollout](https://github.com/heyjonyyy/rocket/issues/60).
 Committed issue bodies, Project registry and per-PR blockers make this handoff
 independent of the chat. Repository contracts govern admission; board edits do
 not substitute for acceptance or scientific approval.
@@ -137,19 +137,19 @@ and auto-merge settings are retained. This removes global approval/last-pusher/
 stale-review/thread-resolution/Governance-check/force/deletion restrictions
 introduced by this governance work; ordinary Git discipline remains.
 
-[#63](https://github.com/jhonnyisaacc/rocket/pull/63) Open Cabinet and
-[#64](https://github.com/jhonnyisaacc/rocket/pull/64) ISM EPS changed from
+[#63](https://github.com/heyjonyyy/rocket/pull/63) Open Cabinet and
+[#64](https://github.com/heyjonyyy/rocket/pull/64) ISM EPS changed from
 BLOCKED/REVIEW_REQUIRED to **CLEAN / MERGEABLE**, with no required review or
 registered check runs. No repository merge blocker remains in the live readback.
 Their changed paths are excluded from scoped research CI; no research WIP slot,
 admission, second account/App or scientific reviewer is needed. These PRs remain
-outside research dispatch. During final verification, `jhonnyisaacc` merged #63
+outside research dispatch. During final verification, `heyjonyyy` merged #63
 at 20:30:06 UTC and #64 at 20:30:11 UTC on 2026-10-05. Both are now **MERGED**.
 This correction did not perform those merges or validate their feature branches.
 
 Scientific independence records model/family, role, isolated pre-result context,
 contribution history, exact commit/artifact hashes and decision. The publishing
-GitHub actor may be `jhonnyisaacc` for both implementation and genuinely
+GitHub actor may be `heyjonyyy` for both implementation and genuinely
 independent evidence. The manifest verifier now requires `review_provenance`
 and rejects design/implementation/outcome-access conflicts. A second GitHub
 account/App is optional technical infrastructure and provides no scientific

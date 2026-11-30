@@ -135,13 +135,13 @@ than pretending a volatility snapshot or hit rate is an edge. No model fills fac
 
 New narrowly scoped issues:
 
-- [#13](https://github.com/jhonnyisaacc/rocket/issues/13): executable capability
+- [#13](https://github.com/heyjonyyy/rocket/issues/13): executable capability
   dispatch and advertised-but-unimplemented Massive/OpenBB CFTC fallbacks. Catalog
   entries now describe only implemented paths. A slot is not an attempted provider.
-- [#14](https://github.com/jhonnyisaacc/rocket/issues/14): inventory RPC agreement,
+- [#14](https://github.com/heyjonyyy/rocket/issues/14): inventory RPC agreement,
   token-program/parser coverage and zero-balance reconciliation. This is a separate
   inventory integrity project; caller holdings remain authoritative.
-- [#15](https://github.com/jhonnyisaacc/rocket/issues/15): exact Cava factual
+- [#15](https://github.com/heyjonyyy/rocket/issues/15): exact Cava factual
   claim-to-measure/time-window verification (including reliable gold acquisition).
   Broad FRED topic context must never be described as proof of every video claim.
 

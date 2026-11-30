@@ -12,7 +12,7 @@ Written before any scanner change. No threshold in this file is new. Nothing her
 | `hl.py:N` | `rocket/providers/hyperliquid.py` on this branch |
 | `cftc.py:N` | `rocket/providers/cftc.py` on this branch |
 | `STAGED:N`, `BT:N` | `artifacts/futures_desk/STAGED_CONTRACT_v0.md`, `artifacts/futures_desk/BACKTEST_TOP100.md` on this branch |
-| `PR28 C:N` | `.rocket/research/full_strategy_v1/CONTRACT.md` on `codex/crypto-strategy-research` ([PR #28](https://github.com/jhonnyisaacc/rocket/pull/28), read-only) |
+| `PR28 C:N` | `.rocket/research/full_strategy_v1/CONTRACT.md` on `codex/crypto-strategy-research` ([PR #28](https://github.com/heyjonyyy/rocket/pull/28), read-only) |
 | `PR28 E:N` | `.rocket/research/full_strategy_v1/engine.py` on the same branch |
 | `T:N` | `.rocket/research/full_strategy_v1/inputs/technical.yaml` on the same branch (the "YAML") |
 | `V:N` | `.rocket/research/full_strategy_v1/inputs/elcriptopanavideos.md` on the same branch (Pana transcript) |

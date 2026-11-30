@@ -15,14 +15,14 @@ ROOT=Path(__file__).resolve().parents[2]
 def snapshot_for(key):
     config=authority(ROOT); contract=config['items'][key]; fields=contract['fields']
     selected={
-        'id':contract['id'],'project_id':config['project']['id'],'repository':'jhonnyisaacc/rocket',
+        'id':contract['id'],'project_id':config['project']['id'],'repository':'heyjonyyy/rocket',
         'primary_work_item':True,'status':'Ready','priority':fields['Priority'],
         'admission_verified':True,'unlock_verified':True,'dependencies_verified':True,
         'kill_condition':fields['Kill Condition'],'research_state':'Admitted',
         'review_tier':fields['Review Tier'],'gate_source':fields['Gate Source'],
         'trial_budget':fields['Trial Budget'],'trials_consumed':fields['Trials Consumed']}
     others=[{'id':config['items'][other]['id'],'project_id':config['project']['id'],
-             'repository':'jhonnyisaacc/rocket','primary_work_item':True,'status':'Parked'}
+             'repository':'heyjonyyy/rocket','primary_work_item':True,'status':'Parked'}
             for other in config['primary_work_item_keys'] if other!=key]
     return {'project_id':config['project']['id'],'items':[selected,*others]}
 
@@ -56,7 +56,7 @@ def test_ordinary_engineering_prs_are_outside_research_dispatch_and_wip():
     snapshot = snapshot_for('power')
     snapshot['items'].extend({
         'id': f'ordinary-pr-{number}', 'status': 'In Progress',
-        'primary_work_item': True, 'repository': 'jhonnyisaacc/rocket',
+        'primary_work_item': True, 'repository': 'heyjonyyy/rocket',
         'project_id': snapshot['project_id'],
     } for number in (63, 64, 999))
     assert next_item(snapshot) == snapshot['items'][0]

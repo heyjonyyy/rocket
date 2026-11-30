@@ -10,7 +10,7 @@
 
 Actual MOM-002 reviewer: **UNRESOLVED**. Existing Codex/Muse collaborators on MOM-000 do not automatically qualify as independent MOM-002 admission reviewers. The human may approve identity/process in #56. Record stable agent identity, model family, human operator/GitHub actor and contribution history; names alone are not evidence of independence.
 
-GitHub operations may all use the real owner `@jhonnyisaacc`. GitHub actor
+GitHub operations may all use the real owner `@heyjonyyy`. GitHub actor
 identity alone proves no scientific independence. Repository operations remain
 LIGHTWEIGHT; separate GitHub accounts, Apps or collaborators are optional and
 are not required for merges or research admission. CODEOWNERS is informational.
@@ -39,7 +39,7 @@ Admission outcomes: APPROVE; APPROVE_WITH_PRE_RESULT_CHANGES (renewed review req
 | PROSPECTIVE_VALIDATION | Separately admitted frozen forward forecasts, stopping rule, isolated mature outcomes and independent exact-artifact review; historical PASS alone does not admit it. |
 | CAPITAL | Human-only risk/value/capital authorization; agents stop at READY_FOR_CAPITAL_REVIEW. |
 
-[#60](https://github.com/jhonnyisaacc/rocket/issues/60) retires mandatory GitHub
+[#60](https://github.com/heyjonyyy/rocket/issues/60) retires mandatory GitHub
 identity separation after the human's workflow correction. Scientific independence
 is documented by process and artifacts; a second technical identity is optional,
 not a prerequisite of #54 or ordinary repository operation. #56's accepted

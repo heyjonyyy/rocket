@@ -11,7 +11,7 @@ do not replace it with repository-wide controls or branch/actor exceptions.
 
 Independent review records model/family, role, isolated pre-result context,
 contribution history, exact reviewed revision/artifacts and decision. Scientific
-contributor roles differ; the record may be committed/pushed by `jhonnyisaacc`.
+contributor roles differ; the record may be committed/pushed by `heyjonyyy`.
 GitHub mergeability never constitutes scientific acceptance. The manifest
 verifier checks review provenance and authorization without GitHub permissions.
 
@@ -108,4 +108,4 @@ Official path: `rocket research score <experiment-id>`. The manifest must be adm
 
 Public market data cannot be perfectly cryptographically hidden from an agent with network access. The goal is auditable admissibility. Independent scientific review evidence, canonical Git history and durable receipt publication are part of the trust boundary; hashes cannot prove that a human/agent did not inspect data elsewhere. Local file locks serialize one checkout only. There is no deployed scoring service, secret outcome vault, independent reviewer, or live-trading authority. MOM-002 remains Draft and has no scorer in this PR.
 
-Historical failures: [trial ledger](TRIAL_LEDGER.md). Collector: [operations](PROSPECTIVE_OPERATIONS.md). [Roles](AGENT_ROLES.md). [Project](https://github.com/users/jhonnyisaacc/projects/4).
+Historical failures: [trial ledger](TRIAL_LEDGER.md). Collector: [operations](PROSPECTIVE_OPERATIONS.md). [Roles](AGENT_ROLES.md). [Project](https://github.com/users/heyjonyyy/projects/4).

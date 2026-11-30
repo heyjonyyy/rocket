@@ -12,7 +12,7 @@ Review only the FINAL isolated pre-result packet after #58 acceptance, finalized
 
 ## Inherited evidence
 
-https://github.com/jhonnyisaacc/rocket/blob/7c42582168e7538cfac00393bc3ffce54beb21b1/docs/research/momentum/MOM_002_PROPOSAL.md; https://github.com/jhonnyisaacc/rocket/blob/7c42582168e7538cfac00393bc3ffce54beb21b1/docs/research/momentum/MOM_002_REVIEW_STATE.json; https://github.com/jhonnyisaacc/rocket/pull/49
+https://github.com/heyjonyyy/rocket/blob/7c42582168e7538cfac00393bc3ffce54beb21b1/docs/research/momentum/MOM_002_PROPOSAL.md; https://github.com/heyjonyyy/rocket/blob/7c42582168e7538cfac00393bc3ffce54beb21b1/docs/research/momentum/MOM_002_REVIEW_STATE.json; https://github.com/heyjonyyy/rocket/pull/49
 
 ## Unlock condition
 
@@ -52,11 +52,11 @@ UNRESOLVED — no independent reviewer has been selected.
 
 ## Evidence links
 
-https://github.com/jhonnyisaacc/rocket/blob/7c42582168e7538cfac00393bc3ffce54beb21b1/docs/research/momentum/MOM_002_PROPOSAL.md; https://github.com/jhonnyisaacc/rocket/blob/7c42582168e7538cfac00393bc3ffce54beb21b1/docs/research/momentum/MOM_002_REVIEW_STATE.json; https://github.com/jhonnyisaacc/rocket/pull/49
+https://github.com/heyjonyyy/rocket/blob/7c42582168e7538cfac00393bc3ffce54beb21b1/docs/research/momentum/MOM_002_PROPOSAL.md; https://github.com/heyjonyyy/rocket/blob/7c42582168e7538cfac00393bc3ffce54beb21b1/docs/research/momentum/MOM_002_REVIEW_STATE.json; https://github.com/heyjonyyy/rocket/pull/49
 
 Safety: `READ_ONLY_RESEARCH_ONLY_HUMAN_GATED`. No scoring, trading or live execution is authorized by this issue. WIP limit: 3.
 
 ## Review Tier
 
-SCIENTIFIC_ADMISSION, Gate Source REVIEW, Trial Budget 0, Trials Consumed 0. Isolation, no result access, non-designing/non-implementing reviewer, exact commit/artifact approval. Record model/family, role, isolated context, contribution history and exact hashes/decision. Publication by @jhonnyisaacc is allowed; a second GitHub account/App is not required. #60 mandatory identity rollout is retired.
+SCIENTIFIC_ADMISSION, Gate Source REVIEW, Trial Budget 0, Trials Consumed 0. Isolation, no result access, non-designing/non-implementing reviewer, exact commit/artifact approval. Record model/family, role, isolated context, contribution history and exact hashes/decision. Publication by @heyjonyyy is allowed; a second GitHub account/App is not required. #60 mandatory identity rollout is retired.
 

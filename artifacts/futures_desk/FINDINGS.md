@@ -1,6 +1,6 @@
 # Futures desk findings — live 6-bar gate vs staged states vs PR #28
 
-Read-only reference: https://github.com/jhonnyisaacc/rocket/pull/28 (`codex/crypto-strategy-research`, not merged). Production lines are `main` at the time of this note (`rocket/workflows/crypto.py`, `rocket/providers/hyperliquid.py`).
+Read-only reference: https://github.com/heyjonyyy/rocket/pull/28 (`codex/crypto-strategy-research`, not merged). Production lines are `main` at the time of this note (`rocket/workflows/crypto.py`, `rocket/providers/hyperliquid.py`).
 
 ## Does the 6-bar gate explain empty live scans?
 

@@ -2,7 +2,7 @@
 
 Read `docs/research/RESEARCH_CHARTER.md`, `AUTONOMOUS_RESEARCH_PROTOCOL.md`,
 `AGENT_ROLES.md`, and `TRIAL_LEDGER.md` before research work. Follow the
-Project at https://github.com/users/jhonnyisaacc/projects/4 and committed
+Project at https://github.com/users/heyjonyyy/projects/4 and committed
 contracts. Project edits alone do not grant experiment admission.
 
 - Keep `READ_ONLY_RESEARCH_ONLY_HUMAN_GATED`. Never enable orders/trading.

@@ -12,7 +12,7 @@ Draft only. Candidate target direction * log(P[t+7d]/P[t]) / S_t. Inherit BTC, c
 
 ## Inherited evidence
 
-https://github.com/jhonnyisaacc/rocket/pull/49; https://github.com/jhonnyisaacc/rocket/blob/7c42582168e7538cfac00393bc3ffce54beb21b1/docs/research/momentum/MOM_002_PROPOSAL.md; https://github.com/jhonnyisaacc/rocket/blob/7c42582168e7538cfac00393bc3ffce54beb21b1/docs/research/momentum/MOM_002_REVIEW_STATE.json
+https://github.com/heyjonyyy/rocket/pull/49; https://github.com/heyjonyyy/rocket/blob/7c42582168e7538cfac00393bc3ffce54beb21b1/docs/research/momentum/MOM_002_PROPOSAL.md; https://github.com/heyjonyyy/rocket/blob/7c42582168e7538cfac00393bc3ffce54beb21b1/docs/research/momentum/MOM_002_REVIEW_STATE.json
 
 ## Unlock condition
 
@@ -52,7 +52,7 @@ UNRESOLVED — independent identity/process must be approved
 
 ## Evidence links
 
-https://github.com/jhonnyisaacc/rocket/pull/49; https://github.com/jhonnyisaacc/rocket/blob/7c42582168e7538cfac00393bc3ffce54beb21b1/docs/research/momentum/MOM_002_PROPOSAL.md; https://github.com/jhonnyisaacc/rocket/blob/7c42582168e7538cfac00393bc3ffce54beb21b1/docs/research/momentum/MOM_002_REVIEW_STATE.json
+https://github.com/heyjonyyy/rocket/pull/49; https://github.com/heyjonyyy/rocket/blob/7c42582168e7538cfac00393bc3ffce54beb21b1/docs/research/momentum/MOM_002_PROPOSAL.md; https://github.com/heyjonyyy/rocket/blob/7c42582168e7538cfac00393bc3ffce54beb21b1/docs/research/momentum/MOM_002_REVIEW_STATE.json
 
 Safety: `READ_ONLY_RESEARCH_ONLY_HUMAN_GATED`. No scoring, trading or live execution is authorized by this issue. WIP limit: 3.
 

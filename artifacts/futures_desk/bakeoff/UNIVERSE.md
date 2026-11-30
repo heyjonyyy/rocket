@@ -102,7 +102,7 @@ No academic paper found in this pass states a 4h location plus a 1h confirm as t
 
 ### Nave `docs/technical.yaml`
 
-Source: https://github.com/jhonnyisaacc/nave/blob/180d0b8adac03a2a999f6f9d83db45642de8f3d0/docs/technical.yaml
+Source: https://github.com/heyjonyyy/nave/blob/180d0b8adac03a2a999f6f9d83db45642de8f3d0/docs/technical.yaml
 
 What it predicts: after a weekly bias and a confirming daily structure, a pullback into a 4h confluence zone, then a 1h flip inside that zone, continues toward the next confluence zone. A 1h pattern with no 4h setup is noise.
 
@@ -138,7 +138,7 @@ Failure modes: 1.2 is outcome-selected. The YAML says it is a project refinement
 
 ### PR #28 mechanical reading
 
-Source, read-only: https://github.com/jhonnyisaacc/rocket/blob/codex/crypto-strategy-research/.rocket/research/full_strategy_v1/CONTRACT.md and `engine.py` on that branch. Pull request: https://github.com/jhonnyisaacc/rocket/pull/28
+Source, read-only: https://github.com/heyjonyyy/rocket/blob/codex/crypto-strategy-research/.rocket/research/full_strategy_v1/CONTRACT.md and `engine.py` on that branch. Pull request: https://github.com/heyjonyyy/rocket/pull/28
 
 `CONTRACT.md` opens: "This is a testable interpretation, NOT user-approved doctrine, a validated edge, or a complete test of all Cryptopana branches."
 
@@ -148,7 +148,7 @@ Failure modes already recorded on that branch: 0 of 6,480 snapshots admitted; hi
 
 ### `theory_v2.py` is not this YAML
 
-Source: https://github.com/jhonnyisaacc/nave/blob/180d0b8adac03a2a999f6f9d83db45642de8f3d0/trading/crypto/theory_v2.py
+Source: https://github.com/heyjonyyy/nave/blob/180d0b8adac03a2a999f6f9d83db45642de8f3d0/trading/crypto/theory_v2.py
 
 The module docstring describes a weekly velocity gate, a daily trend, a 50–95% chase band, a 4h trend match, and a 1h stop. The executable `evaluate` path does not match the YAML note that forbids a 4h moving-average match, and it does not match its own docstring on window lengths (`daily_confirms` uses 10 closes, not 20; `four_h_setup_valid` uses 8 closes, not 12). It is frozen separately as `theory-v2-code`, incumbent, not as family 3's rule.
 
@@ -204,7 +204,7 @@ These are historical specifications. None is the default winner. None is install
 
 ### theory-v2
 
-Repo: https://github.com/jhonnyisaacc/nave/blob/180d0b8adac03a2a999f6f9d83db45642de8f3d0/trading/crypto/theory_v2.py
+Repo: https://github.com/heyjonyyy/nave/blob/180d0b8adac03a2a999f6f9d83db45642de8f3d0/trading/crypto/theory_v2.py
 
 Runnable path: `TheoryV2Engine.evaluate`. Default extras (`cross_asset_fn`, `recovery_config`, `squeeze_config`) are off. `evaluate_squeeze_daily` is not on that path. `range_breakout_bias` is on that path when velocity is neutral.
 
@@ -237,7 +237,7 @@ The baseline contract `staged-zone-as-entry` asks the later replay to treat `ZON
 
 ### `swing_4h1h_v0`
 
-Searched this branch, `jhonnyisaacc/rocket`, and `jhonnyisaacc/nave` for `swing_4h1h`. No file and no symbol. Not a contract. If it appears later, it joins this incumbent list. It is not invented here.
+Searched this branch, `heyjonyyy/rocket`, and `heyjonyyy/nave` for `swing_4h1h`. No file and no symbol. Not a contract. If it appears later, it joins this incumbent list. It is not invented here.
 
 ## What was not merged
 

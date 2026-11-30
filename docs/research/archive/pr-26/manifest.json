@@ -15,13 +15,13 @@
       "source_path": "docs/SHORTS_V2.md",
       "canonical_path": "docs/research/archive/pr-26/docs/SHORTS_V2.md",
       "sha256": "5556658b842f31ff45e8271adec51b66a2daf3a46a794b8dfab89aeed95a4b38",
-      "source_url": "https://github.com/jhonnyisaacc/rocket/blob/d198e80a5b43b0d28de1da7ba50845230de4b1f1/docs/SHORTS_V2.md"
+      "source_url": "https://github.com/heyjonyyy/rocket/blob/d198e80a5b43b0d28de1da7ba50845230de4b1f1/docs/SHORTS_V2.md"
     },
     {
       "source_path": "docs/analysis/shorts_v2_backtest.md",
       "canonical_path": "docs/research/archive/pr-26/docs/analysis/shorts_v2_backtest.md",
       "sha256": "aab9b5ab7df214f4987eb96fc1bad035811867dde8b20684be0f739b036afd47",
-      "source_url": "https://github.com/jhonnyisaacc/rocket/blob/d198e80a5b43b0d28de1da7ba50845230de4b1f1/docs/analysis/shorts_v2_backtest.md"
+      "source_url": "https://github.com/heyjonyyy/rocket/blob/d198e80a5b43b0d28de1da7ba50845230de4b1f1/docs/analysis/shorts_v2_backtest.md"
     }
   ],
   "closure": {
@@ -31,7 +31,7 @@
     "closed_at": "2026-10-05T20:58:56Z",
     "source_revision": "d198e80a5b43b0d28de1da7ba50845230de4b1f1",
     "canonical_preservation_revision": "d0aedbc59017982173cdf7081384641941980609",
-    "closing_note": "https://github.com/jhonnyisaacc/rocket/pull/26#issuecomment-6002806200",
+    "closing_note": "https://github.com/heyjonyyy/rocket/pull/26#issuecomment-6002806200",
     "archive_label": "evidence-archive"
   }
 }

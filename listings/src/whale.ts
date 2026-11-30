@@ -25,7 +25,7 @@ export interface WhaleClient {
   swap(command: WhaleSwap): Promise<WhaleResult>;
 }
 
-export const WHALE_REPO = "https://github.com/jhonnyisaacc/whale";
+export const WHALE_REPO = "https://github.com/heyjonyyy/whale";
 
 export function dryRunWhaleClient(): WhaleClient {
   return {

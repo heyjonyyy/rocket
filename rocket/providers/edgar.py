@@ -18,7 +18,7 @@ from rocket.providers.fmp import endpoint_attempt
 from rocket.providers.protocols import ProviderResult
 
 TICKERS_URL = "https://www.sec.gov/files/company_tickers.json"
-DEFAULT_USER_AGENT = "rocket research (https://github.com/jhonnyisaacc/rocket/issues)"
+DEFAULT_USER_AGENT = "rocket research (https://github.com/heyjonyyy/rocket/issues)"
 _LOCK = threading.Lock()
 _LAST_REQUEST = 0.0
 

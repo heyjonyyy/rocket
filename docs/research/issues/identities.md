@@ -12,7 +12,7 @@ GitHub actor identity alone does not prove scientific independence. Record the
 reviewer model/family, role, isolated pre-result context, contribution history,
 exact reviewed commit/artifact hashes and decision in the research artifacts and
 Project. The reviewer must not have designed or implemented the experiment.
-The evidence may be operationally committed/pushed by `jhonnyisaacc`.
+The evidence may be operationally committed/pushed by `heyjonyyy`.
 
 #56 still resolves the scientific reviewer/process and human values. #54 still
 requires the final isolated exact-artifact packet after accepted prerequisites.

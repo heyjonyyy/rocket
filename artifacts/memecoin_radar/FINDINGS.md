@@ -14,7 +14,7 @@ The old collector path that this repo deliberately did not revive is WebSocket â
 
 ## What PR #27 showed, and what this branch does not take from it
 
-[PR #27](https://github.com/jhonnyisaacc/rocket/pull/27) (`feat/cryptofutures_v3`, open, about 1 GB) is a read-only reference. It is not merged here, and its caches are not copied into this branch.
+[PR #27](https://github.com/heyjonyyy/rocket/pull/27) (`feat/cryptofutures_v3`, open, about 1 GB) is a read-only reference. It is not merged here, and its caches are not copied into this branch.
 
 What it actually established:
 

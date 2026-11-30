@@ -12,7 +12,7 @@ Every current/historical PR needs an explicit deterministic disposition so open 
 
 ## Inherited evidence
 
-https://github.com/jhonnyisaacc/rocket/pull/38; https://github.com/jhonnyisaacc/rocket/pull/40; https://github.com/jhonnyisaacc/rocket/pull/46; https://github.com/jhonnyisaacc/rocket/pull/26; https://github.com/jhonnyisaacc/rocket/pull/50
+https://github.com/heyjonyyy/rocket/pull/38; https://github.com/heyjonyyy/rocket/pull/40; https://github.com/heyjonyyy/rocket/pull/46; https://github.com/heyjonyyy/rocket/pull/26; https://github.com/heyjonyyy/rocket/pull/50
 
 ## Unlock condition
 
@@ -52,7 +52,7 @@ UNRESOLVED — independent identity/process must be approved
 
 ## Evidence links
 
-https://github.com/jhonnyisaacc/rocket/pull/38; https://github.com/jhonnyisaacc/rocket/pull/40; https://github.com/jhonnyisaacc/rocket/pull/46; https://github.com/jhonnyisaacc/rocket/pull/26; https://github.com/jhonnyisaacc/rocket/pull/50
+https://github.com/heyjonyyy/rocket/pull/38; https://github.com/heyjonyyy/rocket/pull/40; https://github.com/heyjonyyy/rocket/pull/46; https://github.com/heyjonyyy/rocket/pull/26; https://github.com/heyjonyyy/rocket/pull/50
 
 Safety: `READ_ONLY_RESEARCH_ONLY_HUMAN_GATED`. No scoring, trading or live execution is authorized by this issue. WIP limit: 3.
 

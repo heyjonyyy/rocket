@@ -4,12 +4,12 @@ Pinned on initial inspection, 2026-10-02. These revisions preserve evidence inde
 
 | PR | Inspected revision | Evidence |
 | --- | --- | --- |
-| #49 | `7c42582168e7538cfac00393bc3ffce54beb21b1` | [PR](https://github.com/jhonnyisaacc/rocket/pull/49) / [tree](https://github.com/jhonnyisaacc/rocket/tree/7c42582168e7538cfac00393bc3ffce54beb21b1) |
-| #50 | `b8ddbd0d1f477f82f96b26298885b97b0f95e063` | [PR](https://github.com/jhonnyisaacc/rocket/pull/50) / [tree](https://github.com/jhonnyisaacc/rocket/tree/b8ddbd0d1f477f82f96b26298885b97b0f95e063) |
-| #38 | `dedb8e42794f47b70e68c4b7f6cec89fc48f1d6f` | [PR](https://github.com/jhonnyisaacc/rocket/pull/38) / [tree](https://github.com/jhonnyisaacc/rocket/tree/dedb8e42794f47b70e68c4b7f6cec89fc48f1d6f) |
-| #40 | `cf8486ff323d53276273fcbeb28f084e7b07b984` | [PR](https://github.com/jhonnyisaacc/rocket/pull/40) / [tree](https://github.com/jhonnyisaacc/rocket/tree/cf8486ff323d53276273fcbeb28f084e7b07b984) |
-| #46 | `79b83a2f60d0352988ba752828065375bfc3b6be` | [PR](https://github.com/jhonnyisaacc/rocket/pull/46) / [tree](https://github.com/jhonnyisaacc/rocket/tree/79b83a2f60d0352988ba752828065375bfc3b6be) |
-| #26 | `d198e80a5b43b0d28de1da7ba50845230de4b1f1` | [PR](https://github.com/jhonnyisaacc/rocket/pull/26) / [tree](https://github.com/jhonnyisaacc/rocket/tree/d198e80a5b43b0d28de1da7ba50845230de4b1f1) |
+| #49 | `7c42582168e7538cfac00393bc3ffce54beb21b1` | [PR](https://github.com/heyjonyyy/rocket/pull/49) / [tree](https://github.com/heyjonyyy/rocket/tree/7c42582168e7538cfac00393bc3ffce54beb21b1) |
+| #50 | `b8ddbd0d1f477f82f96b26298885b97b0f95e063` | [PR](https://github.com/heyjonyyy/rocket/pull/50) / [tree](https://github.com/heyjonyyy/rocket/tree/b8ddbd0d1f477f82f96b26298885b97b0f95e063) |
+| #38 | `dedb8e42794f47b70e68c4b7f6cec89fc48f1d6f` | [PR](https://github.com/heyjonyyy/rocket/pull/38) / [tree](https://github.com/heyjonyyy/rocket/tree/dedb8e42794f47b70e68c4b7f6cec89fc48f1d6f) |
+| #40 | `cf8486ff323d53276273fcbeb28f084e7b07b984` | [PR](https://github.com/heyjonyyy/rocket/pull/40) / [tree](https://github.com/heyjonyyy/rocket/tree/cf8486ff323d53276273fcbeb28f084e7b07b984) |
+| #46 | `79b83a2f60d0352988ba752828065375bfc3b6be` | [PR](https://github.com/heyjonyyy/rocket/pull/46) / [tree](https://github.com/heyjonyyy/rocket/tree/79b83a2f60d0352988ba752828065375bfc3b6be) |
+| #26 | `d198e80a5b43b0d28de1da7ba50845230de4b1f1` | [PR](https://github.com/heyjonyyy/rocket/pull/26) / [tree](https://github.com/heyjonyyy/rocket/tree/d198e80a5b43b0d28de1da7ba50845230de4b1f1) |
 
 #49 is the proposed momentum canonical implementation; independent foundation acceptance is tracked in #51. Its REPLICATION_REPORT.md preserves original #49/#50 arrays and DOWN bug traces. Its CFTC_LINEAGE_AUDIT.md separates future provider fixes from FUT-005's independent annual ZIP/release-lag path. MOM_002_REVIEW_STATE.json has reviewer/approved commit null, no fitting and zero predictive scores. The 5 UP/8 DOWN reconciliation is reported in #49; final program acceptance is still pending. Do not promote #50's original 5/7 as canonical truth.
 
@@ -78,9 +78,9 @@ the final head `877a77afcdcc1fee1521518ce0b5c3a4d54daaed`, which
 
 | #49 document at `877a77a` | SHA-256 |
 | --- | --- |
-| [REPLICATION_REPORT.md](https://github.com/jhonnyisaacc/rocket/blob/877a77afcdcc1fee1521518ce0b5c3a4d54daaed/docs/research/momentum/REPLICATION_REPORT.md) | `52150c3de972f4e94050f7ba7a7bde4d19cbf83ec6ed37072c359b1936f90b69` |
-| [CFTC_LINEAGE_AUDIT.md](https://github.com/jhonnyisaacc/rocket/blob/877a77afcdcc1fee1521518ce0b5c3a4d54daaed/docs/research/momentum/CFTC_LINEAGE_AUDIT.md) | `1d639f77d5510f2263151a4ba1f4d5b92a151154f440f13314c7d2bfcf492a01` |
-| [MOM_002_REVIEW_STATE.json](https://github.com/jhonnyisaacc/rocket/blob/877a77afcdcc1fee1521518ce0b5c3a4d54daaed/docs/research/momentum/MOM_002_REVIEW_STATE.json) | `644282bd27c1a67a77d9448628df4a535ca0154b1c153309ad6d251b39a7fcd9` |
+| [REPLICATION_REPORT.md](https://github.com/heyjonyyy/rocket/blob/877a77afcdcc1fee1521518ce0b5c3a4d54daaed/docs/research/momentum/REPLICATION_REPORT.md) | `52150c3de972f4e94050f7ba7a7bde4d19cbf83ec6ed37072c359b1936f90b69` |
+| [CFTC_LINEAGE_AUDIT.md](https://github.com/heyjonyyy/rocket/blob/877a77afcdcc1fee1521518ce0b5c3a4d54daaed/docs/research/momentum/CFTC_LINEAGE_AUDIT.md) | `1d639f77d5510f2263151a4ba1f4d5b92a151154f440f13314c7d2bfcf492a01` |
+| [MOM_002_REVIEW_STATE.json](https://github.com/heyjonyyy/rocket/blob/877a77afcdcc1fee1521518ce0b5c3a4d54daaed/docs/research/momentum/MOM_002_REVIEW_STATE.json) | `644282bd27c1a67a77d9448628df4a535ca0154b1c153309ad6d251b39a7fcd9` |
 
 The #26/#38/#40/#46 archives (43 documents) were re-verified byte-identical to
 their source revisions on the same date.

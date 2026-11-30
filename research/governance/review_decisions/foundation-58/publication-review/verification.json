@@ -241,7 +241,7 @@
   "selected_project_items": {
     "reconcile": {
       "id": "PVTI_lAHOA5rv284Blgkvzg-sTcs",
-      "url": "https://github.com/jhonnyisaacc/rocket/issues/51",
+      "url": "https://github.com/heyjonyyy/rocket/issues/51",
       "title": "research(momentum): reconcile MOM-000 implementations",
       "fields": {
         "Trials Consumed": 0,
@@ -268,7 +268,7 @@
     },
     "mom002": {
       "id": "PVTI_lAHOA5rv284Blgkvzg-sTiU",
-      "url": "https://github.com/jhonnyisaacc/rocket/issues/53",
+      "url": "https://github.com/heyjonyyy/rocket/issues/53",
       "title": "research(momentum): MOM-002 continuous breakout-quality experiment",
       "fields": {
         "Trials Consumed": 0,
@@ -296,7 +296,7 @@
     },
     "review": {
       "id": "PVTI_lAHOA5rv284Blgkvzg-sTlU",
-      "url": "https://github.com/jhonnyisaacc/rocket/issues/54",
+      "url": "https://github.com/heyjonyyy/rocket/issues/54",
       "title": "review(momentum): independent admission review for MOM-002",
       "fields": {
         "Trials Consumed": 0,
@@ -323,12 +323,12 @@
     },
     "charter": {
       "id": "PVTI_lAHOA5rv284Blgkvzg-sTr4",
-      "url": "https://github.com/jhonnyisaacc/rocket/issues/56",
+      "url": "https://github.com/heyjonyyy/rocket/issues/56",
       "title": "governance: freeze near-term human decisions before MOM-002 admission",
       "fields": {
         "Trials Consumed": 0,
         "Proposer": "Human research mandate",
-        "Implementer": "Human jhonnyisaacc supplies decisions",
+        "Implementer": "Human heyjonyyy supplies decisions",
         "Research Reviewer": "Human charter decision; scientific reviewer UNRESOLVED",
         "Program Outcome": "Active",
         "Status": "Ready",
@@ -350,7 +350,7 @@
     },
     "power": {
       "id": "PVTI_lAHOA5rv284Blgkvzg-tZKg",
-      "url": "https://github.com/jhonnyisaacc/rocket/issues/58",
+      "url": "https://github.com/heyjonyyy/rocket/issues/58",
       "title": "research(momentum): MOM-002 pre-outcome power and gate feasibility audit",
       "fields": {
         "Trials Consumed": 0,
