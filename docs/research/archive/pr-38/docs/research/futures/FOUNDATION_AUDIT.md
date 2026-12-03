@@ -2,7 +2,7 @@
 
 Status: `CANONICAL_FOUNDATION_READY`, 2026-09-30. The research history,
 family admission policy, main reconciliation and narrow automated verification
-are complete. [GitHub research CI](https://github.com/jhonnyisaacc/rocket/actions/runs/36755956070)
+are complete. [GitHub research CI](https://github.com/jesuisjony/rocket/actions/runs/36755956070)
 passed on `e5e4e46`: offline tests, pinned Ruff and whitespace checks. The PR
 is mergeable and remains a draft; it has not been merged. This readiness
 concerns the research foundation, not a validated strategy or an admission.
